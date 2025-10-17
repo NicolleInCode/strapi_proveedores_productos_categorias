@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "proveedores",
+  "info": {
+    "singularName": "proveedor",
+    "pluralName": "proveedores",
+    "displayName": "Proveedor",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "Name": {
+      "type": "string",
+      "required": true
+    },
+    "Addres": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "Phone": {
+      "type": "string",
+      "required": true,
+      "unique": true,
+      "maxLength": 13,
+      "minLength": 10
+    },
+    "Email": {
+      "type": "email",
+      "required": true,
+      "unique": true
+    },
+    "Name_Of_Contac": {
+      "type": "string",
+      "required": true
+    },
+    "FK_productos": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::producto.producto",
+      "mappedBy": "FK_proveedor"
+    },
+    "Document": {
+      "type": "string",
+      "required": true,
+      "unique": true,
+      "maxLength": 10
+    }
+  }
+}

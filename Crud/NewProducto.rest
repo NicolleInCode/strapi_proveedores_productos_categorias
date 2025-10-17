@@ -1,0 +1,16 @@
+POST http://localhost:1337/api/productos/new-producto
+# GET http://localhost:1337/api/productos?populate=*
+# GET http://localhost:1337/api/proveedores
+# GET http://127.0.0.1:1337/api/categorias
+Authorization: bearer d5e400099d81a2e56d8c8c0d198b56509f376dc6beca482885ce80deca3040f7aa0df57284d04192a75894834aaeb22a489aa812ebccdb675211f000818510b01eda5b71bca790575eb81ece190e4870258055701e09e27f9a6cacf2c0d57f0016f940a118d97fa7b9549fb3684ce6bcd5f85064222cb0113fc9b849dd8b730d
+Content-Type: application/json
+
+{
+    "Name": "Pan rollo",
+    "Description": "pan blanco delicioso unidad",
+    "Price": 500,
+    "Stock": 200,
+    "FK_proveedor": "11111",
+    "FK_categorias":["Alimentos Procesados Artesanalmente"]
+}
+
